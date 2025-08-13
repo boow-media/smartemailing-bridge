@@ -1,0 +1,28 @@
+/* Tabulka logu – zlepšení čitelnosti detailu */
+.seb-log-table .seb-log-detail {
+  max-width: 560px;
+  word-break: break-all;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+
+/* Akční tlačítka pod tabulkou logu */
+.seb-log-actions {
+  margin-top: 12px;
+}
+
+.seb-log-action-form {
+  display: inline-block;
+  margin-right: 8px;
+}
+
+/* Jemné zarovnání formulářové tabulky v Obecném nastavení */
+.seb-form-table th {
+  width: 240px;
+}
+
+/* Seznam v nápovědě */
+.seb-help-list {
+  list-style: disc;
+  padding-left: 18px;
+}

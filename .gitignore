@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+# IDE
+.vscode/
+.idea/
+# Archives
+*.zip
+# Node/Composer (kdybys někdy přidal)
+node_modules/
+vendor/
